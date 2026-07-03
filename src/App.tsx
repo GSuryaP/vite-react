@@ -69,7 +69,7 @@ const DATA = {
     },
     {
       role: "Logistics Head", org: "Equinox – The Space Club, PESU ECC",
-      period: "May 2025 – Present", badge: "Club Lead", status: "Active",
+      period: "May 2025 – Present", badge: "Club Lead", status: "Completed",
       bullets: [
         "Oversee end-to-end event planning for workshops, hackathons, and club activities — managing schedules, resources, and cross-functional teams.",
         "Ensure smooth logistical execution for all club-wide events, coordinating with sponsors, venues, and internal teams.",
@@ -622,7 +622,7 @@ export default function App() {
                 <div style={{ animation: "fade-up .5s ease forwards", opacity: 0, animationDelay: "0.05s" }}>
                   <div style={{ display: "inline-flex", alignItems: "center", gap: 10, border: `1px solid ${T.accent}55`, background: T.accentSoft, padding: "7px 18px", marginBottom: 28, fontFamily: FONT_MONO }}>
                     <span style={{ width: 8, height: 8, borderRadius: "50%", background: T.accent2, animation: "pulse-glow 1.4s ease-in-out infinite" }} />
-                    <span style={{ fontSize: 12, fontWeight: 700, color: T.accent2, letterSpacing: "0.16em", textTransform: "uppercase" }}>Status: Available for Hire</span>
+                    <span style={{ fontSize: 12, fontWeight: 700, color: T.accent2, letterSpacing: "0.16em", textTransform: "uppercase" }}>Status: Open to Opportunities</span>
                   </div>
                 </div>
                 <div style={{ animation: "fade-up .5s ease forwards", opacity: 0, animationDelay: "0.12s" }}>
@@ -688,7 +688,7 @@ export default function App() {
                     { year: "2023", label: "Joined PES University" },
                     { year: "2024", label: "SMCC Head — Equinox Club" },
                     { year: "2025", label: "Research Intern at CCNCS" },
-                    { year: "Now", label: "Logistics Head · Building" },
+                    { year: "Now", label: "Logistics Head — Equinox Club" },
                   ].map((item, i) => (
                     <div key={i} style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 12 }}>
                       <span style={{ fontSize: 12, color: item.year === "Now" ? T.accent2 : T.textFaint, flexShrink: 0, fontFamily: FONT_MONO, width: 38 }}>{item.year}</span>
@@ -775,8 +775,8 @@ export default function App() {
                   <div style={{ padding: 34, background: T.bgPanel }}>
                     <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18, marginBottom: 26 }}>
                       <div>
-                        <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: T.textFaint, marginBottom: 5, fontFamily: FONT_MONO }}>Hiring</div>
-                        <div style={{ fontSize: 15, fontWeight: 600, color: T.accent2, fontFamily: FONT_MONO }}>Yes</div>
+                        <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: T.textFaint, marginBottom: 5, fontFamily: FONT_MONO }}>Available</div>
+                        <div style={{ fontSize: 15, fontWeight: 600, color: T.accent2, fontFamily: FONT_MONO }}>Open to work</div>
                       </div>
                       <div>
                         <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: T.textFaint, marginBottom: 5, fontFamily: FONT_MONO }}>Response time</div>
