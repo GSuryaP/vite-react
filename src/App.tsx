@@ -832,7 +832,7 @@ const Portrait = () => (
   >
     <img
       src="/imt1.png"
-      {/* src="/profile.png" */}
+      /* src="/profile.png" */
       alt="Surya Prakash"
       style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
       onError={(e) => { const t = e.target; t.style.display = "none"; t.nextSibling.style.display = "flex"; }}
