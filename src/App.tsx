@@ -826,7 +826,7 @@ const Portrait = () => (
     }}
   >
     <img
-      src="/img1.jpeg"
+      src="/imt1.png"
       /* src="/profile.png" */
       alt="Surya Prakash"
       style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
