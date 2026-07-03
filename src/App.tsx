@@ -784,7 +784,7 @@ export default function App() {
                       </div>
                     </div>
                     <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: T.textFaint, marginBottom: 5, fontFamily: FONT_MONO }}>Modes</div>
-                    <div style={{ fontSize: 15, fontWeight: 600, color: T.ink, fontFamily: FONT_MONO, marginBottom: 18 }}>Internship · Collab · Freelance · OSS</div>
+                    <div style={{ fontSize: 15, fontWeight: 600, color: T.ink, fontFamily: FONT_MONO, marginBottom: 18 }}>Internship · Full-time · Research · OSS</div>
                     <p style={{ fontSize: 14, color: T.textMuted, lineHeight: 1.8, margin: "0 0 28px", fontFamily: FONT_BODY }}>
                       Open to internships, research collaborations, freelance projects, and open-source work. Let's build something impactful together.
                     </p>
@@ -802,8 +802,8 @@ export default function App() {
         {/* ── FOOTER ── */}
         <footer style={{ borderTop: `1px solid ${T.line}`, background: T.bg, padding: "30px 0", position: "relative", zIndex: 2 }}>
           <div style={{ ...C, display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 14 }}>
-            <p style={{ fontSize: 13, color: T.textFaint, fontFamily: FONT_BODY }}>© {new Date().getFullYear()} <span style={{ color: T.textMuted }}>Gonella Siva Sai Surya Prakash</span>. All rights reserved.</p>
-            <p style={{ fontSize: 13, color: T.textFaint, fontFamily: FONT_MONO }}>React · Sora · JetBrains Mono</p>
+            <p style={{ fontSize: 13, color: T.textFaint, fontFamily: FONT_BODY }}>© {new Date().getFullYear()} <span style={{ color: T.textMuted }}>Gonella Siva Sai Surya Prakash</span>.</p>
+            <p style={{ fontSize: 13, color: T.textFaint, fontFamily: FONT_MONO }}>Built with React • TypeScript • Tailwind CSS</p>
           </div>
         </footer>
       </div>
