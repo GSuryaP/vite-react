@@ -182,7 +182,7 @@ const HACKATHONS = [
   {
     name: "Deloitte Capstone Program",
     org: "Deloitte",
-    period: "2025",
+    period: "2026 - Ongoing",
     role: "Participant",
     desc: "Participated in Deloitte's Capstone Program, collaborating on an industry-oriented solution that addressed real-world business challenges using technology, analytical thinking, and structured problem-solving.",
     tags: ["Problem Solving", "Teamwork", "Business Innovation"],
@@ -190,7 +190,7 @@ const HACKATHONS = [
   {
     name: "Flipkart GridLock 2.0",
     org: "Flipkart",
-    period: "2025",
+    period: "2026 - Ongoing",
     role: "Participant",
     desc: "Developed an AI-powered traffic intelligence solution to identify congestion hotspots, analyze traffic patterns, and generate actionable insights using computer vision, data analytics, and machine learning as part of Flipkart GridLock 2.0.",
     tags: ["AI", "Machine Learning", "Computer Vision"],
@@ -198,7 +198,7 @@ const HACKATHONS = [
   {
     name: "Epsilon TeXpedition",
     org: "Epsilon",
-    period: "2025",
+    period: "2026",
     role: "Participant",
     desc: "Participated in Epsilon's TeXpedition hackathon, collaborating with a team to design and develop an innovative technology solution for a real-world challenge within a limited timeframe, emphasizing creativity, rapid prototyping, and impactful problem-solving.",
     tags: ["Innovation", "Rapid Prototyping", "Teamwork"],
@@ -826,7 +826,7 @@ const Portrait = () => (
     }}
   >
     <img
-      src="/imt1.png"
+      src="/img1.jpeg"
       /* src="/profile.png" */
       alt="Surya Prakash"
       style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
