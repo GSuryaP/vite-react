@@ -38,8 +38,8 @@ const DATA = {
   last: "Surya Prakash",
   role: "Software Developer & AI Enthusiast",
   tagline: "CSE Undergrad at PES University, Bengaluru — building intelligent systems for the real world.",
-  bio: "I'm a third-year Computer Science Engineering student at PES University with a strong grip on full-stack development, distributed systems, and AI-powered applications. My curiosity about how software works under the hood has driven me to build everything from real-time network tools to cloud-native analytics dashboards.",
-  bio2: "I thrive in fast-paced collaborative environments — hackathons, research labs, and open-source projects. I'm actively seeking internship opportunities where I can ship meaningful products and grow alongside talented engineers.",
+  bio: "I'm a final-year Computer Science Engineering student at PES University with a strong grip on full-stack development, distributed systems, and AI-powered applications. My curiosity about how software works under the hood has driven me to build everything from real-time network tools to cloud-native analytics dashboards.",
+  bio2: "I thrive in fast-paced collaborative environments — hackathons, research labs, and open-source projects. I'm currently preparing for campus placements and actively applying to software engineering internships, looking to ship meaningful products and grow alongside talented engineers.",
   email: "gonellasurya2005@gmail.com",
   phone: "+91 9880410689",
   location: "Bengaluru, Karnataka, India",
@@ -693,11 +693,12 @@ export default function App() {
                 </div>
                 <div style={{ marginTop: 22, padding: "24px 28px", border: `1px solid ${T.line}`, background: T.bgCard }}>
                   <div style={{ fontSize: 12, color: T.textFaint, letterSpacing: "0.14em", textTransform: "uppercase", marginBottom: 18, fontFamily: FONT_MONO }}>Timeline</div>
-                  {[
+                 {[
                     { year: "2023", label: "Joined PES University" },
                     { year: "2024", label: "SMCC Head — Equinox Club" },
                     { year: "2025", label: "Research Intern at CCNCS" },
-                    { year: "Now", label: "Logistics Head — Equinox Club" },
+                    { year: "2026", label: "Teaching Assistant — Computer Networks" },
+                    { year: "Now", label: "Open to Internships & Full-Time Roles" },
                   ].map((item, i) => (
                     <div key={i} style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 12 }}>
                       <span style={{ fontSize: 12, color: item.year === "Now" ? T.accent2 : T.textFaint, flexShrink: 0, fontFamily: FONT_MONO, width: 38 }}>{item.year}</span>
