@@ -52,7 +52,7 @@ const DATA = {
       role: "B.Tech — Computer Science & Engineering", org: "PES University, Bengaluru",
       period: "2023 – Present", badge: "Education", status: "In Progress",
       bullets: [
-        "Maintaining a CGPA of 8.73 through my 5th semester, consistently in the top tier of the batch.",
+        "Maintaining a CGPA of 8.53 through my 6th semester, currently in my 7th semester.",
         "Awarded the Prof. CNR Scholarship for the 1st, 3rd, and 4th semesters — given to the top 20% of students.",
         "Active member of multiple technical and cultural clubs, contributing to hackathons and collaborative engineering projects.",
       ],
@@ -649,7 +649,7 @@ export default function App() {
                   <HeroBtn href="#projects">View projects</HeroBtn>
                 </div>
                 <div style={{ animation: "fade-up .5s ease forwards", opacity: 0, animationDelay: "0.33s", display: "grid", gridTemplateColumns: "repeat(4,auto)", gap: 40, paddingTop: 28, borderTop: `1px solid ${T.line}`, flexWrap: "wrap" }}>
-                  {[["8.73", "CGPA"], ["6+", "PROJECTS"], ["1", "INTERNSHIP"], ["2+", "CLUB ROLES"]].map(([v, l]) => (
+                  {[["8.53", "CGPA"], ["6+", "PROJECTS"], ["1", "INTERNSHIP"], ["2+", "CLUB ROLES"]].map(([v, l]) => (
                     <div key={l}>
                       <div style={{ fontSize: 30, fontWeight: 700, color: T.ink, fontFamily: FONT_DISPLAY }}>{v}</div>
                       <div style={{ fontSize: 11, color: T.textFaint, letterSpacing: "0.14em", textTransform: "uppercase", marginTop: 4, fontFamily: FONT_MONO }}>{l}</div>
@@ -686,7 +686,7 @@ export default function App() {
               </Reveal>
               <Reveal delay={0.08}>
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 1, background: T.line }}>
-                  <Counter to="8.73" label="CGPA" />
+                  <Counter to="8.53" label="CGPA" />
                   <Counter to="6" suffix="+" label="Projects" />
                   <Counter to="1" label="Internship" />
                   <Counter to="2" suffix="+" label="Club Roles" />
