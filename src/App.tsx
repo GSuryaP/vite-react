@@ -59,6 +59,15 @@ const DATA = {
       tags: ["React", "Node.js", "Express", "MongoDB", "JavaScript", "Git", "AWS"],
     },
     {
+    role: "Teaching Assistant — Computer Networks", org: "PES University",
+    period: "Jan 2026 – May 2026", badge: "Teaching", status: "Completed",
+    bullets: [
+      "Assisted faculty in delivering the Computer Networks course, conducting viva sessions and grading assignments.",
+      "Served as primary point of contact between students and faculty, coordinating classroom and lab sessions.",
+    ],
+    tags: [],
+    },
+    {
       role: "Research Intern", org: "Center of Computer Networks & CyberSecurity (CCNCS)",
       period: "Jun 2025 – Jul 2025", badge: "Internship", status: "Completed",
       bullets: [
@@ -104,7 +113,7 @@ const DATA = {
       title: "Personal Expense Tracker System",
       desc: "A full-stack expense management application built with Spring Boot following the MVC architecture, featuring secure multi-user authentication, role-based access control, expense analytics, and admin management. It supports CRUD operations, interactive charts, user-specific expense isolation, and seamless migration from H2 to MySQL.",
       icon: <Wallet size={18} />, tags: ["Spring Boot", "Spring Security", "Thymeleaf", "Hibernate", "MySQL", "H2"],
-      repo: "https://github.com/GSuryaP/Expense-Tracker",
+      repo: "https://github.com/GSuryaP/Multi-User-Smart-Finance-Management-System",
       status: "Completed",
     },
     {
@@ -191,7 +200,7 @@ const HACKATHONS = [
     name: "Flipkart GridLock 2.0",
     org: "Flipkart",
     period: "2026 - Ongoing",
-    role: "Participant",
+    role: "Finalist — Round 2 off 3 (Results Awaited)",
     desc: "Developed an AI-powered traffic intelligence solution to identify congestion hotspots, analyze traffic patterns, and generate actionable insights using computer vision, data analytics, and machine learning as part of Flipkart GridLock 2.0.",
     tags: ["AI", "Machine Learning", "Computer Vision"],
   },
