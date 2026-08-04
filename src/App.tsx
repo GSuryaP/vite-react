@@ -45,7 +45,7 @@ const DATA = {
   location: "Bengaluru, Karnataka, India",
   github: "https://github.com/GSuryaP",
   linkedin: "https://linkedin.com/in/g-s-s-surya-prakash/",
-  resume: "/GonellaSuryaPrakash_Resume.pdf",
+  resume: "/Gonella_Resume.pdf",
 
   experiences: [
     {
