@@ -85,17 +85,17 @@ const TIMELINE = [["2023", "Joined PES University"], ["2024", "SMCC Head — Equ
 
 /* ───────── TOKENS: cool paper + ink + one ultramarine accent ───────── */
 const P = { bg: "var(--bg)", surf: "var(--surf)", ink: "var(--ink)", mute: "var(--mute)", line: "var(--line)", acc: "var(--acc)", acc2: "var(--acc2)", dk: "var(--dk)", dk2: "var(--dk2)", dkLine: "rgba(255,255,255,.12)", dkMute: "#a2abc8" };
-const F = { d: "'Instrument Serif',Georgia,serif", b: "'Inter Tight',sans-serif", m: "'IBM Plex Mono',monospace" };
+const F = { d: "'Fraunces',Georgia,serif", b: "'Plus Jakarta Sans',sans-serif", m: "'DM Mono',monospace" };
 const GRAD = `linear-gradient(100deg, ${P.acc}, ${P.acc2})`;
 
 const CSS = `
 :root{--bg:#eceef3;--surf:#ffffff;--ink:#0b1020;--mute:#566079;--line:rgba(11,16,32,.12);--acc:#3b4cff;--acc2:#7c5cff;--dk:#0b1020;--dk2:#121a33;--navbg:rgba(236,238,243,.82);--pill:rgba(255,255,255,.6);--chip:rgba(255,255,255,.85);color-scheme:light}
 [data-theme="dark"]{--bg:#0a0e1c;--surf:#121930;--ink:#eef1fb;--mute:#a2abc8;--line:rgba(255,255,255,.12);--acc:#6b7bff;--acc2:#9a82ff;--dk:#05070f;--dk2:#0f1630;--navbg:rgba(10,14,28,.82);--pill:rgba(255,255,255,.06);--chip:rgba(18,25,48,.85);color-scheme:dark}
 html.tt *,html.tt *::before,html.tt *::after{transition:background-color .5s,color .5s,border-color .5s,fill .5s!important}
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;font-size:17px}
-body{font-family:${F.b};background:${P.bg};color:${P.ink};overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{font-family:${F.b};background:${P.bg};color:${P.ink};overflow-x:hidden;-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
 a{text-decoration:none;color:inherit}a,button{cursor:pointer}
 ::selection{background:${P.acc};color:#fff}
 ::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:${P.bg}}::-webkit-scrollbar-thumb{background:${P.acc};border-radius:8px}
@@ -106,8 +106,10 @@ a{text-decoration:none;color:inherit}a,button{cursor:pointer}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(59,76,255,.5)}100%{box-shadow:0 0 0 12px rgba(59,76,255,0)}}
 @keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,-30px) scale(1.12)}}
+@keyframes shimmer{to{background-position:200% center}}
 @keyframes blink{50%{opacity:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
+.shim{font-style:italic;background:linear-gradient(100deg,var(--acc),var(--acc2),var(--acc));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 6s linear infinite}
 .ln{display:block;overflow:hidden;padding-bottom:.08em}.ln>span{display:block;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
 .fd{opacity:0;animation:fade .9s cubic-bezier(.2,.8,.2,1) forwards}
 .card{position:relative;background:${P.surf};border:1px solid ${P.line};border-radius:16px;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .25s ease-out;transform-style:preserve-3d}
@@ -222,7 +224,8 @@ const Title = ({ tag, title, sub, dark }) => (
       <span style={{ font: `500 12px ${F.m}`, letterSpacing: ".16em", textTransform: "uppercase", color: dark ? "#9aa6ff" : P.acc }}>{tag}</span>
       <span style={{ flex: 1, maxWidth: 160, height: 1, background: dark ? P.dkLine : P.line }} />
     </div>
-    <h2 style={{ fontFamily: F.d, fontWeight: 400, fontSize: "clamp(46px,6.8vw,92px)", lineHeight: 1, letterSpacing: "-.01em" }}>{title}</h2>
+    <h2 style={{ fontFamily: F.d, fontWeight: 400, fontSize: "clamp(40px,5.4vw,74px)", lineHeight: 1, letterSpacing: "-.01em" }}>{title}</h2>
+    <span style={{ display: "block", width: 64, height: 3, borderRadius: 3, background: GRAD, marginTop: 20 }} />
     {sub && <p style={{ fontSize: 17, color: dark ? P.dkMute : P.mute, marginTop: 16, maxWidth: 560, lineHeight: 1.7 }}>{sub}</p>}
   </Reveal>
 );
@@ -284,6 +287,7 @@ const ProjectCard = ({ p, i }) => (
     <Tilt max={6} className="card dk" style={{ height: "100%", display: "flex", flexDirection: "column", padding: 26 }}>
       <div style={{ display: "flex", alignItems: "center", marginBottom: 20 }}>
         <span style={{ width: 44, height: 44, borderRadius: 12, display: "grid", placeItems: "center", background: "rgba(124,92,255,.18)", color: "#b5a4ff" }}>{p.icon}</span>
+        <span style={{ fontFamily: F.d, fontStyle: "italic", fontSize: 22, color: P.dkMute, marginLeft: 14 }}>{String(i + 1).padStart(2, "0")}</span>
         <a href={p.repo} target="_blank" rel="noreferrer" aria-label={`${p.title} on GitHub`} className="btn ol" style={{ marginLeft: "auto", padding: "8px 16px", fontSize: 13 }}><Github size={14} /> Code</a>
       </div>
       <h3 style={{ fontFamily: F.d, fontWeight: 400, fontSize: 30, lineHeight: 1.1, marginBottom: 12 }}>{p.title}</h3>
@@ -354,17 +358,17 @@ export default function App() {
       </nav>
 
       {/* HERO */}
-      <section id="home" style={{ minHeight: "100vh", display: "flex", alignItems: "center", padding: "140px 0 90px", position: "relative", overflow: "hidden" }}>
-        <div className="grid-bg" />
+      <section id="home" onMouseMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); e.currentTarget.style.setProperty("--hx", e.clientX - r.left + "px"); e.currentTarget.style.setProperty("--hy", e.clientY - r.top + "px"); }} style={{ minHeight: "100vh", display: "flex", alignItems: "center", padding: "140px 0 90px", position: "relative", overflow: "hidden" }}>
+        <div className="grid-bg" /><div aria-hidden style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "radial-gradient(520px circle at var(--hx,70%) var(--hy,30%), rgba(59,76,255,.16), transparent 60%)" }} />
         <div style={{ ...C, position: "relative", width: "100%" }}>
           <div className="hero-g" style={{ display: "grid", gridTemplateColumns: "1.4fr 1fr", gap: 70, alignItems: "center" }}>
             <div>
               <div className="fd" style={{ animationDelay: ".1s", display: "inline-flex", alignItems: "center", gap: 10, padding: "7px 16px", border: `1px solid ${P.line}`, borderRadius: 99, background: "var(--pill)", font: `500 12px ${F.m}`, marginBottom: 30 }}>
                 <span style={{ width: 8, height: 8, borderRadius: "50%", background: P.acc, animation: "pulse 1.6s infinite" }} />Based in Bengaluru, India
               </div>
-              <h1 style={{ fontFamily: F.d, fontWeight: 400, fontSize: "clamp(56px,8.6vw,128px)", lineHeight: .95, letterSpacing: "-.02em", marginBottom: 28 }}>
+              <h1 style={{ fontFamily: F.d, fontWeight: 400, fontSize: "clamp(44px,5.6vw,82px)", lineHeight: .95, letterSpacing: "-.025em", marginBottom: 28 }}>
                 <span className="ln"><span style={{ animationDelay: ".2s" }}>{DATA.first}</span></span>
-                <span className="ln"><span style={{ animationDelay: ".35s", fontStyle: "italic", background: GRAD, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>{DATA.last}</span></span>
+                <span className="ln"><span style={{ animationDelay: ".35s" }}><span className="shim">{DATA.last}</span></span></span>
               </h1>
               <div className="fd" style={{ animationDelay: ".7s" }}>
                 <div style={{ font: `500 17px ${F.m}`, color: P.ink, marginBottom: 14, minHeight: 26 }}><span style={{ color: P.acc }}>›</span> <Typewriter words={DATA.roles} /></div>
@@ -441,7 +445,7 @@ export default function App() {
       {/* CONTACT */}
       <Sec id="contact" bg={P.dk} dark w={1100}>
         <Reveal>
-          <h2 style={{ fontFamily: F.d, fontWeight: 400, fontSize: "clamp(52px,9vw,128px)", lineHeight: .98, letterSpacing: "-.02em", marginBottom: 22 }}>Let's build<br /><span style={{ fontStyle: "italic", background: GRAD, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>something great.</span></h2>
+          <h2 style={{ fontFamily: F.d, fontWeight: 400, fontSize: "clamp(42px,6.6vw,96px)", lineHeight: .98, letterSpacing: "-.02em", marginBottom: 22 }}>Let's build<br /><span className="shim">something great.</span></h2>
           <p style={{ fontSize: 18, color: P.dkMute, maxWidth: 540, lineHeight: 1.7, marginBottom: 48 }}>Happy to chat about projects, research collaborations, or open-source work. I usually reply within 24 hours.</p>
         </Reveal>
         <div className="two" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 40 }}>
