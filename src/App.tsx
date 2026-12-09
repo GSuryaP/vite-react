@@ -202,12 +202,12 @@ const Terminal2 = () => {
   let start = 0;
   return (
     <div style={{ padding: 1.5, borderRadius: 18, background: `linear-gradient(135deg, var(--acc), transparent 40%, var(--acc2))`, boxShadow: "0 30px 60px -24px rgba(5,7,15,.8), 0 0 40px -10px rgba(107,123,255,.45)" }}>
-      <div style={{ position: "relative", width: 296, borderRadius: 17, overflow: "hidden", background: "linear-gradient(160deg,#0d1329,#05070f)", color: "#c9d1ff", font: `500 11.5px/1.7 ${F.m}` }}>
+      <div style={{ position: "relative", width: "min(334px,86vw)", borderRadius: 17, overflow: "hidden", background: "linear-gradient(160deg,#0d1329,#05070f)", color: "#c9d1ff", font: `500 13px/1.7 ${F.m}` }}>
         <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "10px 14px", borderBottom: "1px solid rgba(255,255,255,.08)", background: "rgba(255,255,255,.03)" }}>
           {["#ff6b8a", "#ffc46b", "#5eead4"].map((c) => <span key={c} style={{ width: 8, height: 8, borderRadius: "50%", background: c, opacity: .85 }} />)}
-          <span style={{ marginLeft: "auto", fontSize: 10.5, color: "#7d89b8", letterSpacing: ".06em" }}>zsh — surya@dev</span>
+          <span style={{ marginLeft: "auto", fontSize: 11.5, color: "#7d89b8", letterSpacing: ".06em" }}>zsh — surya@dev</span>
         </div>
-        <div style={{ padding: "11px 14px 13px", minHeight: 170 }}>
+        <div style={{ padding: "12px 16px 15px", minHeight: 196 }}>
           {TERM.map(([p, t], i) => {
             const rel = n - start; start += t.length;
             if (rel < 0) return null;
@@ -233,7 +233,7 @@ const Portrait = () => {
   const dot = (c) => ({ width: 10, height: 10, borderRadius: "50%", background: c });
   const ln = { display: "block", whiteSpace: "nowrap" };
   return (
-    <div style={{ position: "relative", width: "min(400px,78vw)", marginBottom: 100 }}>
+    <div style={{ position: "relative", width: "min(400px,78vw)", marginBottom: 150 }}>
       <div aria-hidden style={{ position: "absolute", inset: -40, background: GRAD, opacity: .28, filter: "blur(80px)", borderRadius: "50%", animation: "drift 14s ease-in-out infinite" }} />
       {/* editor-window frame */}
       <Tilt max={5} style={{ borderRadius: 22, padding: 0, boxShadow: "0 50px 90px -40px rgba(11,16,32,.55)" }}>
@@ -257,7 +257,7 @@ const Portrait = () => {
         <div style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", color: P.acc }}><Code2 size={26} /></div>
       </div>
       {/* terminal card */}
-      <div style={{ position: "absolute", left: "clamp(-64px,-8vw,-16px)", bottom: -128, zIndex: 4, animation: "float 7s ease-in-out infinite" }}><Terminal2 /></div>
+      <div style={{ position: "absolute", left: "clamp(-64px,-8vw,-16px)", bottom: -205, zIndex: 4, animation: "float 7s ease-in-out infinite" }}><Terminal2 /></div>
     </div>
   );
 };
