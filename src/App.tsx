@@ -192,48 +192,11 @@ const Cursor = () => {
     <div ref={dot} className="cur" style={{ position: "fixed", top: 0, left: 0, width: 6, height: 6, borderRadius: "50%", background: P.acc, zIndex: 250, pointerEvents: "none" }} /></>;
 };
 
-const TERM = [["$", "whoami"], [">", "surya-prakash"], ["$", "role --current"], [">", "software-developer · ai-enthusiast"], ["$", "stack --top"], [">", "react · python · aws · kafka"], ["$", "status"], [">", "● building · always shipping"]];
-const Terminal2 = () => {
-  const total = TERM.reduce((a, [, t]) => a + t.length, 0); const [n, setN] = useState(0);
-  useEffect(() => {
-    const id = setTimeout(() => setN(n >= total ? 0 : n + 1), n >= total ? 4200 : n === 0 ? 900 : 34);
-    return () => clearTimeout(id);
-  }, [n, total]);
-  let start = 0;
-  return (
-    <div style={{ padding: 1.5, borderRadius: 18, background: `linear-gradient(135deg, var(--acc), transparent 40%, var(--acc2))`, boxShadow: "0 30px 60px -24px rgba(5,7,15,.8), 0 0 40px -10px rgba(107,123,255,.45)" }}>
-      <div style={{ position: "relative", width: "min(334px,86vw)", borderRadius: 17, overflow: "hidden", background: "linear-gradient(160deg,#0d1329,#05070f)", color: "#c9d1ff", font: `500 13px/1.7 ${F.m}` }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "10px 14px", borderBottom: "1px solid rgba(255,255,255,.08)", background: "rgba(255,255,255,.03)" }}>
-          {["#ff6b8a", "#ffc46b", "#5eead4"].map((c) => <span key={c} style={{ width: 8, height: 8, borderRadius: "50%", background: c, opacity: .85 }} />)}
-          <span style={{ marginLeft: "auto", fontSize: 11.5, color: "#7d89b8", letterSpacing: ".06em" }}>zsh — surya@dev</span>
-        </div>
-        <div style={{ padding: "12px 16px 15px", minHeight: 196 }}>
-          {TERM.map(([p, t], i) => {
-            const rel = n - start; start += t.length;
-            if (rel < 0) return null;
-            const shown = Math.min(t.length, rel);
-            const active = (rel >= 0 && rel < t.length) || (i === TERM.length - 1 && n >= total);
-            const isCmd = p === "$";
-            return (
-              <div key={i} style={{ whiteSpace: "nowrap" }}>
-                <span style={{ color: isCmd ? "#8b97ff" : "#5eead4" }}>{p} </span>
-                <span style={{ color: isCmd ? "#fff" : "#a9b6ff" }}>{t.slice(0, shown).split(" ").map((w, k) => <span key={k} style={{ color: isCmd && w.startsWith("--") ? "#c4a8ff" : undefined }}>{k ? " " : ""}{w}</span>)}</span>
-                {active && <span style={{ color: "#8b97ff", animation: "blink 1s step-end infinite" }}>▌</span>}
-              </div>
-            );
-          })}
-        </div>
-        <div aria-hidden style={{ position: "absolute", inset: 0, pointerEvents: "none", background: "repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0 1px, transparent 1px 3px)" }} />
-      </div>
-    </div>
-  );
-};
-
 const Portrait = () => {
   const dot = (c) => ({ width: 10, height: 10, borderRadius: "50%", background: c });
   const ln = { display: "block", whiteSpace: "nowrap" };
   return (
-    <div style={{ position: "relative", width: "min(400px,78vw)", marginBottom: 150 }}>
+    <div style={{ position: "relative", width: "min(400px,78vw)" }}>
       <div aria-hidden style={{ position: "absolute", inset: -40, background: GRAD, opacity: .28, filter: "blur(80px)", borderRadius: "50%", animation: "drift 14s ease-in-out infinite" }} />
       {/* editor-window frame */}
       <Tilt max={5} style={{ borderRadius: 22, padding: 0, boxShadow: "0 50px 90px -40px rgba(11,16,32,.55)" }}>
@@ -256,8 +219,6 @@ const Portrait = () => {
         </svg>
         <div style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", color: P.acc }}><Code2 size={26} /></div>
       </div>
-      {/* terminal card */}
-      <div style={{ position: "absolute", left: "clamp(-64px,-8vw,-16px)", bottom: -205, zIndex: 4, animation: "float 7s ease-in-out infinite" }}><Terminal2 /></div>
     </div>
   );
 };
