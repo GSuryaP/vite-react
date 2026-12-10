@@ -30,6 +30,10 @@ const DATA = {
       bullets: ["Led digital outreach across Instagram and LinkedIn — designed visual content, managed campaigns, and grew community engagement around space-tech events."], tags: [] },
   ],
   projects: [
+    // TODO: swap repo for the project's own GitHub link once it's available (currently points to the profile)
+    { title: "NetOps: Intelligent Network Automation Framework", icon: <Cpu size={18} />, repo: "https://github.com/GSuryaP",
+      desc: "A closed-loop SDN observability, predictive maintenance, and autonomous mitigation platform. Streams live ONOS and Mininet telemetry through Apache Kafka and PySpark to power ML anomaly detection, fault prediction, and 91.8% accurate Root Cause Analysis (RCA), paired with a FastAPI LLM assistant and 1-click network remediation.",
+      tags: ["ONOS", "Mininet", "Kafka", "PySpark", "FastAPI", "XGBoost", "Python", "Grafana"] },
     { title: "RASA-Driven SDN Management Tool", icon: <Radar size={18} />, repo: "https://github.com/GSuryaP/Distributed-SDN-RASA-Chatbot",
       desc: "A conversational AI system for real-time monitoring, health checks, and fault detection of distributed SDN controllers. Integrates ONOS REST APIs with RASA NLU and Mininet network simulation for automated flow queries and troubleshooting.",
       tags: ["ONOS", "Atomix", "Mininet", "RASA", "Python", "REST APIs"] },
@@ -392,7 +396,7 @@ export default function App() {
                 </div>
               </div>
               <div className="fd stats" style={{ animationDelay: ".9s", display: "grid", gridTemplateColumns: "repeat(4,auto)", gap: 44, paddingTop: 26, borderTop: `1px solid ${P.line}`, justifyContent: "start" }}>
-                {[["8.53", "CGPA"], ["8", "Projects"], ["1", "Internship"], ["2+", "Club roles"]].map(([v, l]) => <div key={l}><div style={{ fontFamily: F.d, fontSize: 40, lineHeight: 1 }}>{v}</div><div style={{ font: `500 11px ${F.m}`, color: P.mute, textTransform: "uppercase", letterSpacing: ".12em", marginTop: 6 }}>{l}</div></div>)}
+                {[["8.53", "CGPA"], ["9", "Projects"], ["1", "Internship"], ["2+", "Club roles"]].map(([v, l]) => <div key={l}><div style={{ fontFamily: F.d, fontSize: 40, lineHeight: 1 }}>{v}</div><div style={{ font: `500 11px ${F.m}`, color: P.mute, textTransform: "uppercase", letterSpacing: ".12em", marginTop: 6 }}>{l}</div></div>)}
               </div>
             </div>
             <div className="fd" style={{ animationDelay: ".4s", display: "flex", justifyContent: "center" }}><Portrait /></div>
@@ -416,7 +420,7 @@ export default function App() {
           </Reveal>
           <div>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, marginBottom: 16 }}>
-              <Counter to="8.53" label="CGPA" /><Counter to="8" suffix="+" label="Projects" /><Counter to="1" label="Internship" /><Counter to="2" suffix="+" label="Club roles" />
+              <Counter to="8.53" label="CGPA" /><Counter to="9" suffix="+" label="Projects" /><Counter to="1" label="Internship" /><Counter to="2" suffix="+" label="Club roles" />
             </div>
             <Reveal delay={0.1}><Tilt max={2} style={{ padding: 26 }}>
               <div style={{ font: `500 11.5px ${F.m}`, textTransform: "uppercase", letterSpacing: ".14em", color: P.mute, marginBottom: 18 }}>Timeline</div>
