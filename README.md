@@ -1,21 +1,44 @@
-# React + TypeScript + Vite
+# Surya Prakash — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, animated personal portfolio built with **React**, **TypeScript** and **Vite**. It showcases my projects, experience, skills and hackathons, with a light/dark theme and smooth, subtle motion throughout.
 
-While this project uses React, Vite supports many popular JS frameworks. [See all the supported frameworks](https://vitejs.dev/guide/#scaffolding-your-first-vite-project).
+**Live site:** [gonellasurya.vercel.app](https://gonellasurya.vercel.app/)
 
-## Deploy Your Own
+<!-- Add a screenshot: save it as public/screenshot.png and uncomment the line below -->
+<!-- ![Portfolio preview](public/screenshot.png) -->
 
-Deploy your own Vite project with Vercel.
+---
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/framework-boilerplates/vite-react&template=vite-react)
+## Features
 
-_Live Example: https://vite-react-example.vercel.app_
+- **Light and dark theme** with a toggle. It follows the system setting and remembers your choice.
+- **Editor-style hero** with an animated role typewriter, a spinning role badge and a cursor-following glow.
+- **Interactive cards** with a subtle 3D tilt and spotlight hover effect.
+- **Scroll animations** including section reveals, animated counters, a progress bar and an expandable experience timeline.
+- **Skills marquee** and a categorised tech-stack grid.
+- **Projects, hackathons and experience** sections driven by a single data object, so content is easy to update.
+- **Contact section** with email, phone, WhatsApp, GitHub, LinkedIn and a downloadable resume.
+- **Responsive and accessible**: mobile menu, keyboard focus styles, and respect for the reduced-motion preference.
 
-### Deploying From Your Terminal
+## Tech Stack
 
-You can deploy your new Vite project with a single command from your terminal using [Vercel CLI](https://vercel.com/download):
+| Area | Tools |
+| --- | --- |
+| Framework | React, TypeScript |
+| Build tool | Vite |
+| Icons | lucide-react |
+| Styling | Inline styles with CSS variables (theming) and a small injected stylesheet |
+| Fonts | Fraunces, Plus Jakarta Sans, DM Mono (Google Fonts) |
+| Hosting | Vercel |
 
-```shell
-$ vercel
-```
+## Contact
+
+**Gonella Siva Sai Surya Prakash**
+- Email: gonellasurya2005@gmail.com
+- GitHub: [@GSuryaP](https://github.com/GSuryaP)
+- LinkedIn: [g-s-s-surya-prakash](https://linkedin.com/in/g-s-s-surya-prakash/)
+- Location: Bengaluru, India
+
+---
+
+© Gonella Siva Sai Surya Prakash. All rights reserved.
